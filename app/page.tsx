@@ -7,7 +7,7 @@ export default function Home() {
     event.preventDefault();
     const data = new FormData(event.currentTarget);
     const body = `Online coaching consultation enquiry\n\nName: ${data.get("name")}\nEmail: ${data.get("email")}\n\n${data.get("message")}`;
-    window.location.href = `mailto:hello@truegainperformance.co.uk?subject=${encodeURIComponent("Online coaching consultation enquiry")}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:truegainperformance@gmail.com?subject=${encodeURIComponent("Online coaching consultation enquiry")}&body=${encodeURIComponent(body)}`;
     setEnquiryNotice("Your email app has been requested. This website has not submitted your enquiry; please send the draft email, or use the address above.");
   }
   return (
@@ -217,7 +217,7 @@ export default function Home() {
         <label><span>Full name</span><input name="name" autoComplete="name" required /></label>
         <label><span>Email address</span><input name="email" type="email" autoComplete="email" required /></label>
         <label className="contactFieldWide"><span>What would you like help with?</span><textarea name="message" rows={5} placeholder="Briefly describe your training goals and preferred consultation times. Please leave detailed medical information for private screening." required /></label>
-      </div><button type="submit" className="button buttonGold">Prepare consultation email</button><p className="onlineSmall">This opens your email app with a draft. Send the email there to complete your enquiry. If it does not open, email <a href="mailto:hello@truegainperformance.co.uk">hello@truegainperformance.co.uk</a> directly.</p><p className="onlineSmall" role="status">{enquiryNotice}</p><p className="onlineSmall">Enquiries receive a reply within 1–2 working days, Monday–Saturday.</p></form></section>
+      </div><button type="submit" className="button buttonGold">Prepare consultation email</button><p className="onlineSmall">This opens your email app with a draft. Send the email there to complete your enquiry. If it does not open, email <a href="mailto:truegainperformance@gmail.com">truegainperformance@gmail.com</a> directly.</p><p className="onlineSmall" role="status">{enquiryNotice}</p><p className="onlineSmall">Enquiries receive a reply within 1–2 working days, Monday–Saturday.</p></form></section>
       <footer className="footer"><img className="footerBrandLogo" src="/true-gain-footer-logo.png" alt="True Gain Performance logo" /><p>Strength. Movement. Longevity.</p><nav className="onlineFooterLinks" aria-label="Footer"><a href="#online-coaching">Online coaching</a><a href="#terms">Payment &amp; cancellation</a><a href="#contact">Contact</a></nav><span>© 2026 True Gain Performance</span></footer>
     </main>
   );
