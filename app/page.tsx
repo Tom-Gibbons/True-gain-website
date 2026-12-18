@@ -1,17 +1,10 @@
 "use client";
-import { useState, type FormEvent } from "react";
+import { useState } from "react";
+const enquiryUrl = "https://docs.google.com/forms/d/e/1FAIpQLSceq4Omh6HJ_ER43Zmkjn6w9VH-_Q-sCPMt-Dsj_E7kc5LEqw/viewform";
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [enquiryNotice, setEnquiryNotice] = useState("");
-  function handleEnquiry(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    const body = `Online coaching consultation enquiry\n\nName: ${data.get("name")}\nEmail: ${data.get("email")}\n\n${data.get("message")}`;
-    window.location.href = `mailto:truegainperformance@gmail.com?subject=${encodeURIComponent("Online coaching consultation enquiry")}&body=${encodeURIComponent(body)}`;
-    setEnquiryNotice("Your email app has been requested. This website has not submitted your enquiry; please send the draft email, or use the address above.");
-  }
   return (
-    <main data-site-version="online-coaching-gold-pricing-v3">
+    <main data-site-version="online-coaching-launch-preparation-v4">
       <header className="tgHeaderExact">
         <a className="tgHeaderLogo" href="#top" aria-label="True Gain home">
           <img src="/true-gain-logo.png" alt="True Gain Performance" />
@@ -28,7 +21,7 @@ export default function Home() {
         </nav>
 
         <a className="tgHeaderConsultation" href="#contact">
-          Book a Consultation
+          Request a Consultation
         </a>
 
         <button
@@ -53,11 +46,12 @@ export default function Home() {
             Stay capable for life.
           </h1>
           <p className="heroText">
-            Personalised online strength coaching for adults 30+. Train at your gym or at home, with a clear programme, weekly check-ins and individual technique feedback from your coach.
+            Personalised online strength coaching designed for adults 30+. Train at your gym or at home, with a clear programme, weekly check-ins and individual technique feedback from your coach.
           </p>
 
           <div className="heroActions">
             <a className="button buttonGold onlineExploreButton" style={{ background: "#e5bd72", color: "#050505", borderColor: "#e5bd72" }} href="#pricing">Explore online coaching</a>
+            <a className="button launchSecondary" href="#contact">Free consultation</a>
           </div>
 
           <div className="heroLocation">
@@ -71,7 +65,7 @@ export default function Home() {
 
 
       <section className="section proofStrip" aria-label="True Gain standards">
-        <div><strong>BSc</strong><span>Sports Science, Strength &amp; Conditioning</span></div>
+        <div><strong>BSc</strong><span>Strength &amp; Conditioning</span></div>
         <div><strong>1:1</strong><span>Individual online coaching</span></div>
         <div><strong>Weekly</strong><span>Progress check-ins</span></div>
         <div><strong>30+</strong><span>Adult-focused training</span></div>
@@ -82,15 +76,19 @@ export default function Home() {
       </section>
       <section className="section onlineSection" id="online-coaching">
         <p className="eyebrow">Online coaching</p><h2>A personal plan.<br />A coach behind it.</h2>
-        <p className="onlineLead">For adults who want structured strength training and individual guidance while training at their own gym or at home.</p>
+        <p className="onlineLead">Designed primarily for adults aged 30+, and open to eligible UK-based adults aged 18 and over. Train independently at your gym or at home with a plan and guidance from your coach.</p>
         <div className="onlineGrid">
           <article className="onlineCard"><span className="planStrap">01 / Programme</span><h3>Built around you</h3><p>Personalised exercises, sets, repetitions and progression matched to your goals, training history, equipment and schedule. Adjustments are made as needed using your training feedback.</p></article>
-          <article className="onlineCard"><span className="planStrap">02 / Check-ins</span><h3>Weekly progress reviews</h3><p>A short weekly check-in covering training, progress, recovery and difficulties, followed by individual coaching feedback. Check-ins are form-based; scheduled live calls are not included.</p></article>
-          <article className="onlineCard"><span className="planStrap">03 / Technique</span><h3>Useful video feedback</h3><p>Submit up to 3 exercise videos per week. Each should show one working set of one exercise, ideally no longer than 60 seconds. Receive practical cues to apply in your next session.</p></article>
+          <article className="onlineCard"><span className="planStrap">02 / Check-ins</span><h3>Weekly progress reviews</h3><p>Submit your check-in on Sunday and receive individual feedback on Monday. We also carry out a structured progress review every six weeks. Scheduled live calls are not included.</p></article>
+          <article className="onlineCard"><span className="planStrap">03 / Technique</span><h3>Useful video feedback</h3><p>Submit up to 3 exercise videos per week. Each should show one working set of one exercise, ideally no longer than 60 seconds. Receive practical cues to apply in your next session. Your allowance resets every Monday and does not roll over.</p></article>
           <article className="onlineCard"><span className="planStrap">04 / Resilience</span><h3>Support how you move</h3><p>Targeted exercises, where appropriate, to support movement quality, physical resilience and reduce injury risk. Coaching does not include injury diagnosis or clinical rehabilitation and cannot guarantee injury prevention.</p></article>
-          <article className="onlineCard"><span className="planStrap">05 / Support</span><h3>Ask your coach</h3><p>Use WhatsApp for training questions and technique submissions. Responses and video feedback are provided within 1–2 working days, Monday–Saturday. Support is asynchronous rather than live or 24-hour access.</p></article>
-          <article className="onlineCard"><span className="planStrap">06 / Delivery</span><h3>Simple to access</h3><p>Your programme and training log are shared through Google Sheets, weekly check-ins use Google Forms, and communication takes place through WhatsApp. No paid coaching app subscription is required.</p></article>
+          <article className="onlineCard"><span className="planStrap">05 / Support</span><h3>Ask your coach</h3><p>Use WhatsApp Business for training questions and technique submissions. Responses and video feedback are provided within two operating days, Monday–Saturday. Support is asynchronous rather than live or 24-hour access.</p></article>
+          <article className="onlineCard"><span className="planStrap">06 / Delivery</span><h3>Simple to access</h3><p>Your programme and training log are shared through Google Sheets, weekly check-ins use Google Forms, and communication takes place through WhatsApp. No paid coaching app subscription is required. General evidence-based nutrition and recovery guidance is included; clinical nutrition advice and medical treatment are not.</p></article>
         </div>
+      </section>
+      <section className="section onlineSection" id="coaching-preview">
+        <p className="eyebrow">Inside your coaching</p><h2>Know what to expect.</h2><p className="onlineLead">A practical example of how your shared training log and weekly check-in work together. These are illustrative examples, not real client records or training prescriptions.</p>
+        <div className="previewGrid"><article className="previewCard"><span className="planStrap">Google Sheets · example</span><h3>Your training log</h3><p>See your sessions, record performance and view your coach’s decisions.</p><div className="previewTableWrap"><table className="previewTable"><caption>Illustrative session</caption><thead><tr><th scope="col">Exercise</th><th scope="col">Sets × reps</th><th scope="col">Coach decision</th></tr></thead><tbody><tr><td>Goblet squat</td><td>3 × 8</td><td>Progress</td></tr><tr><td>Dumbbell row</td><td>3 × 10</td><td>Continue</td></tr><tr><td>Step-up</td><td>2 × 8</td><td>Modify</td></tr></tbody></table></div><p className="previewNote">Your actual exercises, loads, volume and progression are individualised.</p></article><article className="previewCard"><span className="planStrap">Google Forms · example</span><h3>Your weekly check-in</h3><p>Share what worked, what needs attention and how you are getting on.</p><ul className="previewQuestions"><li>How did your training sessions go?</li><li>How was your recovery this week?</li><li>What would you like your coach to review?</li></ul><div className="previewFeedback"><strong>Sunday check-in → Monday feedback</strong><p>Individual feedback and programme adjustments as needed, plus a formal review every six weeks.</p></div></article></div>
       </section>
       <section className="section membershipsSection sessionPricingSection onlineOriginalPricing" id="pricing">
         <div className="membershipHero">
@@ -106,8 +104,8 @@ export default function Home() {
             <p className="membershipOutcome">£450 across three monthly payments, then monthly rolling. Coaching designed around your goals, experience and available equipment.</p>
             <div className="membershipDivider" />
             <p className="membershipIncludes">Your coaching includes</p>
-            <ul><li>Personalised programme and adjustments</li><li>Weekly check-ins and individual feedback</li><li>Up to 3 technique videos per week</li><li>Movement quality and injury-risk reduction exercises where appropriate</li><li>WhatsApp support within 1–2 working days, Monday–Saturday</li></ul>
-            <div className="membershipIdealFor"><span>How it works</span><p>Payments are made monthly in advance, starting when you join. Programmes use Google Sheets, check-ins use Google Forms, and support takes place through WhatsApp. See <a href="#terms">payment and cancellation details</a>.</p></div>
+            <ul><li>Personalised programme and adjustments</li><li>Weekly check-ins and individual feedback</li><li>Up to 3 technique videos per week</li><li>Movement quality and injury-risk reduction exercises where appropriate</li><li>WhatsApp Business support within two operating days, Monday–Saturday</li><li>General nutrition and recovery guidance</li><li>Formal progress review every six weeks</li></ul>
+            <div className="membershipIdealFor"><span>How it works</span><p>Billing and coaching start on the 1st or 15th of a month, with no upfront or part-month charge before your agreed start date. Programmes use Google Sheets, check-ins use Google Forms, and support takes place through WhatsApp. See <a href="#terms">payment and cancellation details</a>.</p></div>
             <a className="button buttonGold" href="#contact">Arrange a free consultation</a>
           </article>
         </div>
@@ -115,12 +113,12 @@ export default function Home() {
       <section className="section onlineSection" id="how-it-works"><p className="eyebrow">Your next steps</p><h2>Clear from the start.</h2><div className="onlineGrid onlineSteps">
         <article className="onlineCard"><span className="planStrap">01 / Consult</span><h3>Have a conversation</h3><p>Start with a complimentary 30-minute phone or video consultation about your goals, training experience and whether online coaching suits you.</p></article>
         <article className="onlineCard"><span className="planStrap">02 / Prepare</span><h3>Set your starting point</h3><p>Complete health screening, consent and your coaching agreement. Confirm your available equipment, payment arrangements and preferred start date before programming begins.</p></article>
-        <article className="onlineCard"><span className="planStrap">03 / Progress</span><h3>Train, review, adapt</h3><p>Log your sessions, complete your weekly check-in and send technique clips. Review progress with your coach before the initial commitment ends.</p></article>
+        <article className="onlineCard"><span className="planStrap">03 / Progress</span><h3>Train, review, adapt</h3><p>Log your sessions, complete your weekly check-in and send technique clips. Review progress formally every six weeks, with adjustments along the way.</p></article>
       </div></section>
       <section className="section coachSection" id="coach">
         <div className="coachVisual">
           <div className="coachImage">
-            <span className="coachImageLabel">Founder & Coach</span>
+            <span className="coachImageLabel">Coaching illustration</span>
           </div>
 
           <div className="coachQualificationCard animatedQualificationCard">
@@ -129,7 +127,7 @@ export default function Home() {
             <div className="qualificationContent">
               <p className="planStrap">Qualified coaching</p>
               <strong>BSc</strong>
-              <span>Sports Science, Strength &amp; Conditioning</span>
+              <span>Strength &amp; Conditioning</span>
               <small>Qualified S&C Coach</small>
             </div>
           </div>
@@ -137,10 +135,9 @@ export default function Home() {
 
         <div className="coachCopy">
           <p className="eyebrow" style={{ color: "#e5bd72" }}>Meet your coach</p>
-          <h2>Expert coaching. Individual attention.</h2>
+          <h2>Meet Thomas Gibbons.</h2>
           <p className="coachLead">
-            True Gain is built around one clear standard: every client receives thoughtful,
-            evidence-led coaching designed around their body, goals and lifestyle.
+            I’m Thomas Gibbons, founder of True Gain Performance and a BSc-qualified strength and conditioning coach. My focus is helping adults build lasting strength and confidence through evidence-led, individual coaching.
           </p>
 
           <div className="coachStory">
@@ -183,7 +180,7 @@ export default function Home() {
           <div className="coachCredentials">
             <div>
               <strong>BSc</strong>
-              <span>Sports Science, Strength &amp; Conditioning</span>
+              <span>Strength &amp; Conditioning</span>
             </div>
             <div>
               <strong>1:1</strong>
@@ -198,27 +195,36 @@ export default function Home() {
       </section>
 
       <section className="section onlineSection" id="terms"><p className="eyebrow">Payment &amp; cancellation</p><h2>Expectations kept clear.</h2><div className="onlineTerms">
-        <p>Coaching costs £150 per calendar month, paid in advance. The first payment is due when you join, with subsequent payments on the same date each month. Where that date does not exist, payment falls on the final day of the month.</p>
-        <p>The initial commitment is three calendar months (£450 across three payments). After that, coaching continues monthly unless cancelled. To stop renewal, email at least seven calendar days before the next payment date. You can give notice during the initial commitment to end coaching when that commitment finishes. Ordinary late notice takes effect at the following renewal, and coaching continues to the end of the paid period.</p>
+        <p>Coaching costs £150 per calendar month. Your agreed start date and first payment are on the 1st or 15th, with subsequent payments on that same day each month. No upfront or part-month payment is due before your agreed start date.</p>
+        <p>The initial commitment is three calendar months (£450 across three payments). After that, coaching continues monthly unless cancelled. Email before your next billing date to stop renewal; you can give notice during the initial commitment to prevent the fourth payment. A renewal reminder is planned seven calendar days before payment — this is not a cancellation notice period. Exceptional circumstances, including requests to freeze or end coaching early, are considered individually.</p>
         <p>These terms do not restrict your statutory rights. Online service contracts generally carry a 14-day cooling-off period from signup. If you want coaching to begin within that period, we will obtain your express request and explain any proportionate charge for services delivered if you cancel. Starting coaching does not automatically remove that cancellation right.</p>
-        <p>Full coaching terms and privacy information are provided before you enter the agreement or pay.</p>
+        <p>This is a summary of the planned coaching arrangement. Full coaching terms, screening and privacy information will be provided before any agreement or payment. Online coaching enrolment and payment are not yet open.</p>
       </div></section>
       <section className="section onlineSection" id="faq"><p className="eyebrow">Before you enquire</p><h2>Your questions answered.</h2><div className="onlineFaq">
         <details><summary>Do I need a gym?</summary><p>No. Your programme can be built around suitable equipment at home or in a gym. We discuss what is available and whether it supports your goals during the consultation.</p></details>
-        <details><summary>How quickly will I receive a reply?</summary><p>Messages and exercise videos receive responses within 1–2 working days, Monday–Saturday. Sunday is not a working day. Messages can be sent at any time, but coaching support is not live or available 24 hours a day.</p></details>
-        <details><summary>How do weekly check-ins work?</summary><p>You complete a short Google Form on an agreed day each week. Your coach reviews it alongside your training log and provides feedback. Weekly live calls are not included.</p></details>
-        <details><summary>How many exercise videos can I submit?</summary><p>Up to 3 each week, showing one working set of one exercise per clip, ideally no longer than 60 seconds. Your coach may request an additional clip when clarification is needed.</p></details>
+        <details><summary>How quickly will I receive a reply?</summary><p>Messages and exercise videos receive responses within two operating days, Monday–Saturday. Sunday is not a working day. Messages can be sent at any time, but coaching support is not live or available 24 hours a day.</p></details>
+        <details><summary>How do weekly check-ins work?</summary><p>Complete your Google Form on Sunday for Monday feedback. Late check-ins receive feedback within two operating days. If you miss a check-in, you receive one reminder and continue your existing programme until feedback is available. Weekly live calls are not included.</p></details>
+        <details><summary>How many exercise videos can I submit?</summary><p>Up to 3 each week, showing one working set of one exercise per clip, ideally no longer than 60 seconds. The allowance resets each Monday and does not roll over.</p></details>
         <details><summary>Can you coach me with an existing injury?</summary><p>Suitability is considered through screening. Some circumstances require assessment or guidance from a physiotherapist or other appropriate clinician before training is adapted. Online coaching is not injury diagnosis or clinical rehabilitation.</p></details>
+        <details><summary>Who is online coaching for?</summary><p>True Gain specialises in adults 30+, but eligible UK-based adults aged 18 and over can enquire. Suitability is established through consultation and screening before coaching begins.</p></details>
         <details><summary>Is private studio coaching available?</summary><p>Private studio services are planned for the future and are not currently available to book. This website currently offers online coaching only.</p></details>
-        <details><summary>How do I cancel?</summary><p>Email at least seven calendar days before your next payment date. Ordinary cancellation takes effect no earlier than the end of the initial three-calendar-month commitment. Your statutory cooling-off and other consumer rights are preserved.</p></details>
+        <details><summary>How do I cancel?</summary><p>Email before your next payment date. You can give advance notice to stop renewal at the end of the initial three-calendar-month commitment. Exceptional circumstances are considered individually. Your statutory cooling-off and other consumer rights are preserved.</p></details>
       </div></section>
       <section className="section contactSection" id="contact"><div className="sectionIntro"><p className="eyebrow">Free 30-minute consultation</p><h2>Start with a conversation.</h2><p className="onlineLead">Discuss your goals and find out whether online coaching is right for you. Consultations take place by phone or video, with no exercise assessment or obligation to join.</p></div>
-      <form className="contactForm onlineEnquiry" onSubmit={handleEnquiry}><div className="contactFields">
-        <label><span>Full name</span><input name="name" autoComplete="name" required /></label>
-        <label><span>Email address</span><input name="email" type="email" autoComplete="email" required /></label>
-        <label className="contactFieldWide"><span>What would you like help with?</span><textarea name="message" rows={5} placeholder="Briefly describe your training goals and preferred consultation times. Please leave detailed medical information for private screening." required /></label>
-      </div><button type="submit" className="button buttonGold">Prepare consultation email</button><p className="onlineSmall">This opens your email app with a draft. Send the email there to complete your enquiry. If it does not open, email <a href="mailto:truegainperformance@gmail.com">truegainperformance@gmail.com</a> directly.</p><p className="onlineSmall" role="status">{enquiryNotice}</p><p className="onlineSmall">Enquiries receive a reply within 1–2 working days, Monday–Saturday.</p></form></section>
-      <footer className="footer"><img className="footerBrandLogo" src="/true-gain-footer-logo.png" alt="True Gain Performance logo" /><p>Strength. Movement. Longevity.</p><nav className="onlineFooterLinks" aria-label="Footer"><a href="#online-coaching">Online coaching</a><a href="#terms">Payment &amp; cancellation</a><a href="#contact">Contact</a></nav><span>© 2026 True Gain Performance</span></footer>
+      <div className="contactForm onlineEnquiry formEmbedShell">
+        <p className="onlineSmall">Submit the form directly to our consultation inbox. Enquiries receive a reply within two operating days, Monday–Saturday. No payment or commitment is required. Online coaching enrolment is not yet open.</p>
+        <p className="onlineSmall">Please do not include health or medical information. See our <a href="#privacy">enquiry privacy notice</a>.</p>
+        <iframe className="enquiryFrame" src={enquiryUrl + "?embedded=true"} title="True Gain Performance consultation enquiry form" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" />
+        <p className="onlineSmall"><a href={enquiryUrl} target="_blank" rel="noopener noreferrer">Open the enquiry form in a new tab</a> if the embedded form does not load. Alternatively, email <a href="mailto:truegainperformance@gmail.com">truegainperformance@gmail.com</a>.</p>
+      </div></section>
+      <section className="section onlineSection" id="privacy"><p className="eyebrow">Your information</p><h2>Enquiry privacy notice.</h2><div className="onlineTerms">
+        <p>Thomas Gibbons, trading as True Gain Performance, is responsible for the information you provide when enquiring. Contact <a href="mailto:truegainperformance@gmail.com">truegainperformance@gmail.com</a> with privacy questions.</p>
+        <p>We collect your name, email address and any optional enquiry details you provide so that we can respond, arrange a consultation and discuss potential coaching. We use this information to take steps at your request before a possible agreement, or for our legitimate interest in responding to general enquiries. Please do not provide health or medical details through this form.</p>
+        <p>We use Google Forms, Sheets and email to receive and manage enquiries, and Vercel to host the website. These providers may process technical and contact data in delivering their services, including processing outside the UK. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google’s privacy policy</a> and <a href="https://vercel.com/legal/privacy-policy" target="_blank" rel="noopener noreferrer">Vercel’s privacy policy</a>. We do not publish your enquiry responses or use them for unsolicited marketing.</p>
+        <p>Where an enquiry does not lead to coaching, our intended retention period is up to six months from the last contact, unless there is a justified need to retain information longer. Separate client privacy information will be provided before onboarding.</p>
+        <p>You may have rights to access, correct, erase, restrict or object to processing your information, and to data portability where applicable. Contact us at the email above. You may also complain to the <a href="https://ico.org.uk/" target="_blank" rel="noopener noreferrer">Information Commissioner’s Office (ICO)</a>.</p>
+      </div></section>
+      <footer className="footer"><img className="footerBrandLogo" src="/true-gain-footer-logo.png" alt="True Gain Performance logo" /><p>Strength. Movement. Longevity.</p><nav className="onlineFooterLinks" aria-label="Footer"><a href="#online-coaching">Online coaching</a><a href="#terms">Payment &amp; cancellation</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a></nav><span>© 2026 True Gain Performance</span></footer>
     </main>
   );
 }
