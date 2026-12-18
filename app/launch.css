@@ -1,0 +1,59 @@
+/* Launch preparation: preserve existing photographic assets and brand. */
+html { scroll-padding-top: 120px; }
+.launchSecondary { border: 1px solid #e5bd72; color: #e5bd72; background: transparent; }
+.launchSecondary:hover { color: #050505; background: #e5bd72; }
+main[data-site-version="online-coaching-launch-preparation-v4"] a:focus-visible,
+main[data-site-version="online-coaching-launch-preparation-v4"] summary:focus-visible,
+main[data-site-version="online-coaching-launch-preparation-v4"] button:focus-visible { outline: 2px solid #e5bd72; outline-offset: 5px; }
+.previewGrid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-top:32px; }
+.previewCard { background:#101010; border:1px solid #403523; padding:clamp(20px,3vw,36px); border-radius:8px; min-width:0; }
+.previewCard h3 { font-size:clamp(24px,3vw,34px); margin:14px 0; color:#f7f2e8; }
+.previewCard p,.previewCard li { color:#d5d0c7; line-height:1.65; }
+.previewTableWrap { overflow-x:auto; margin:22px 0; }
+.previewTable { border-collapse:collapse; width:100%; font-size:14px; text-align:left; color:#f7f2e8; }
+.previewTable caption { text-align:left; color:#e5bd72; padding:0 0 10px; font-weight:600; }
+.previewTable td,.previewTable th { border-bottom:1px solid #403523; padding:12px 8px; vertical-align:top; }
+.previewTable th { color:#e5bd72; font-weight:600; }
+.previewQuestions { padding-left:20px; margin:20px 0; }
+.previewFeedback { border-left:2px solid #e5bd72; padding:12px 16px; background:#191611; color:#e5bd72; }
+.previewFeedback p,.previewNote { font-size:14px; margin:8px 0 0; }
+.formEmbedShell { width:100%; max-width:780px; min-width:0; }
+.enquiryFrame { display:block; width:100%; height:820px; border:0; background:#faf8f3; border-radius:6px; margin:20px 0; }
+.onlineTerms a,.formEmbedShell a { color:#e5bd72; text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
+@media(min-width:1000px) { main[data-site-version="online-coaching-launch-preparation-v4"] .heroPanel h1 { font-size:clamp(3rem,4.6vw,4.8rem); line-height:1.02; } }
+@media(max-width:760px) { html { scroll-padding-top:95px; } .previewGrid { grid-template-columns:1fr; } .enquiryFrame { height:950px; } .previewTable td,.previewTable th {padding:9px 5px;} }
+@media(prefers-reduced-motion:reduce) { main[data-site-version="online-coaching-launch-preparation-v4"] *, main[data-site-version="online-coaching-launch-preparation-v4"] *::before,main[data-site-version="online-coaching-launch-preparation-v4"] *::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; } }
+
+/* Confirmed gold/pricing release v3 */
+main[data-site-version="online-coaching-launch-preparation-v4"] .heroActions a.onlineExploreButton {
+  background: #e5bd72 !important;
+  color: #050505 !important;
+  border: 1px solid #e5bd72 !important;
+}
+main[data-site-version="online-coaching-launch-preparation-v4"] #coach .coachCopy p.eyebrow {
+  color: #e5bd72 !important;
+}
+main[data-site-version="online-coaching-launch-preparation-v4"] #pricing .membershipHero {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 70px;
+  align-items: end;
+  margin-bottom: 78px;
+}
+main[data-site-version="online-coaching-launch-preparation-v4"] #pricing .membershipShowcase {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 720px;
+  margin-inline: auto;
+}
+@media(max-width:900px) {
+  main[data-site-version="online-coaching-launch-preparation-v4"] #pricing .membershipHero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 40px;
+  }
+}
+
+
+@media(min-width:1000px) { main[data-site-version="online-coaching-launch-preparation-v4"] .heroPanel h1 { font-size:clamp(3rem,4.6vw,4.8rem)!important; line-height:1.02!important; } }
+.formEmbedShell { display:block!important; max-width:780px!important; }
+.formEmbedShell .onlineSmall { margin:0 0 14px; }
