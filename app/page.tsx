@@ -212,7 +212,7 @@ export default function Home() {
       </div></section>
       <section className="section contactSection" id="contact"><div className="sectionIntro"><p className="eyebrow">Free 30-minute consultation</p><h2>Start with a conversation.</h2><p className="onlineLead">Discuss your goals and find out whether online coaching is right for you. Consultations take place by phone or video, with no exercise assessment or obligation to join.</p></div>
       <div className="contactForm onlineEnquiry formEmbedShell">
-        <p className="onlineSmall">Submit the form directly to our consultation inbox. Enquiries receive a reply within two operating days, Monday–Saturday. No payment or commitment is required. Online coaching enrolment is not yet open.</p>
+        <p className="onlineSmall">Submit the form directly to our consultation enquiry system. Enquiries receive a reply within two operating days, Monday–Saturday. No payment or commitment is required. Online coaching enrolment is not yet open.</p>
         <p className="onlineSmall">Please do not include health or medical information. See our <a href="#privacy">enquiry privacy notice</a>.</p>
         <iframe className="enquiryFrame" src={enquiryUrl + "?embedded=true"} title="True Gain Performance consultation enquiry form" loading="lazy" referrerPolicy="strict-origin-when-cross-origin" />
         <p className="onlineSmall"><a href={enquiryUrl} target="_blank" rel="noopener noreferrer">Open the enquiry form in a new tab</a> if the embedded form does not load. Alternatively, email <a href="mailto:truegainperformance@gmail.com">truegainperformance@gmail.com</a>.</p>

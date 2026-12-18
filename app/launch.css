@@ -23,3 +23,37 @@ main[data-site-version="online-coaching-launch-preparation-v4"] button:focus-vis
 @media(min-width:1000px) { main[data-site-version="online-coaching-launch-preparation-v4"] .heroPanel h1 { font-size:clamp(3rem,4.6vw,4.8rem); line-height:1.02; } }
 @media(max-width:760px) { html { scroll-padding-top:95px; } .previewGrid { grid-template-columns:1fr; } .enquiryFrame { height:950px; } .previewTable td,.previewTable th {padding:9px 5px;} }
 @media(prefers-reduced-motion:reduce) { main[data-site-version="online-coaching-launch-preparation-v4"] *, main[data-site-version="online-coaching-launch-preparation-v4"] *::before,main[data-site-version="online-coaching-launch-preparation-v4"] *::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; } }
+
+/* Confirmed gold/pricing release v3 */
+main[data-site-version="online-coaching-launch-preparation-v4"] .heroActions a.onlineExploreButton {
+  background: #e5bd72 !important;
+  color: #050505 !important;
+  border: 1px solid #e5bd72 !important;
+}
+main[data-site-version="online-coaching-launch-preparation-v4"] #coach .coachCopy p.eyebrow {
+  color: #e5bd72 !important;
+}
+main[data-site-version="online-coaching-launch-preparation-v4"] #pricing .membershipHero {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 70px;
+  align-items: end;
+  margin-bottom: 78px;
+}
+main[data-site-version="online-coaching-launch-preparation-v4"] #pricing .membershipShowcase {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 720px;
+  margin-inline: auto;
+}
+@media(max-width:900px) {
+  main[data-site-version="online-coaching-launch-preparation-v4"] #pricing .membershipHero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    margin-bottom: 40px;
+  }
+}
+
+
+@media(min-width:1000px) { main[data-site-version="online-coaching-launch-preparation-v4"] .heroPanel h1 { font-size:clamp(3rem,4.6vw,4.8rem)!important; line-height:1.02!important; } }
+.formEmbedShell { display:block!important; max-width:780px!important; }
+.formEmbedShell .onlineSmall { margin:0 0 14px; }
