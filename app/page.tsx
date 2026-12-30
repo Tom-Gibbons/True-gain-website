@@ -93,7 +93,7 @@ export default function Home() {
       <section className="section membershipsSection sessionPricingSection onlineOriginalPricing" id="pricing">
         <div className="membershipHero">
           <div className="membershipHeroCopy"><p className="eyebrow">Online coaching &amp; pricing</p><h2>Invest in consistent progress.</h2><p>Personalised programming and ongoing feedback, with clear expectations from the start.</p></div>
-          <div className="membershipHeroNote"><p className="planStrap">Simple and transparent</p><strong>One complete coaching offer.</strong><span>£150 per calendar month. An initial three-calendar-month commitment, then monthly rolling coaching.</span></div>
+          <div className="membershipHeroNote"><p className="planStrap">2027 founding client rate</p><strong>£150 per calendar month.</strong><span>No price increases during 2027, with at least six months’ price protection from your individual coaching start date.</span></div>
         </div>
         <div className="membershipShowcase">
           <article className="membershipPlan">
@@ -101,7 +101,7 @@ export default function Home() {
             <h3>Online coaching</h3>
             <div className="membershipPriceRow"><p className="price">£150<span>/calendar month</span></p></div>
             <p className="membershipCommitment">Initial 3-calendar-month commitment</p>
-            <p className="membershipOutcome">£450 across three monthly payments, then monthly rolling. Coaching designed around your goals, experience and available equipment.</p>
+            <p className="membershipOutcome">£450 across three monthly payments, then monthly rolling. Coaching designed around your goals, experience and available equipment. The founding rate applies to all clients starting coaching during 2027, with no automatic increase when price protection expires.</p>
             <div className="membershipDivider" />
             <p className="membershipIncludes">Your coaching includes</p>
             <ul><li>Personalised programme and adjustments</li><li>Weekly check-ins and individual feedback</li><li>Up to 3 technique videos per week</li><li>Movement quality and injury-risk reduction exercises where appropriate</li><li>WhatsApp Business support within two operating days, Monday–Saturday</li><li>General nutrition and recovery guidance</li><li>Formal progress review every six weeks</li></ul>
@@ -196,6 +196,7 @@ export default function Home() {
 
       <section className="section onlineSection" id="terms"><p className="eyebrow">Payment &amp; cancellation</p><h2>Expectations kept clear.</h2><div className="onlineTerms">
         <p>Coaching costs £150 per calendar month. Your agreed start date and first payment are on the 1st or 15th, with subsequent payments on that same day each month. No upfront or part-month payment is due before your agreed start date.</p>
+        <p><strong>2027 founding client rate:</strong> All clients commencing coaching during 2027 qualify for the £150 introductory monthly rate. There will be no price increases during 2027, and your rate is protected for at least six months from your own coaching start date. There is no automatic price increase when protection expires. Any proposed increase after your protected period will be communicated with at least 30 days’ written notice, and you may end your membership without penalty before the increase takes effect.</p>
         <p>The initial commitment is three calendar months (£450 across three payments). After that, coaching continues monthly unless cancelled. Email before your next billing date to stop renewal; you can give notice during the initial commitment to prevent the fourth payment. A renewal reminder is planned seven calendar days before payment — this is not a cancellation notice period. Exceptional circumstances, including requests to freeze or end coaching early, are considered individually.</p>
         <p>These terms do not restrict your statutory rights. Online service contracts generally carry a 14-day cooling-off period from signup. If you want coaching to begin within that period, we will obtain your express request and explain any proportionate charge for services delivered if you cancel. Starting coaching does not automatically remove that cancellation right.</p>
         <p>This is a summary of the planned coaching arrangement. Full coaching terms, screening and privacy information will be provided before any agreement or payment. Online coaching enrolment and payment are not yet open.</p>
